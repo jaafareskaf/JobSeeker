@@ -1,0 +1,14 @@
+profiles/*/secrets.json
+*.db
+*.db-wal
+*.db-shm
+.idea/
+__pycache__/
+.superpowers/
+.pytest_cache/
+# personal profiles and data stay private; only the template profile is published
+profiles/*
+!profiles/default/
+job_hunter_profile.json
+secrets.json
+*.xlsx

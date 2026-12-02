@@ -1,0 +1,103 @@
+{
+  "companies": [
+    {
+      "name": "DeepL",
+      "ats": "ashby",
+      "board": "DeepL",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "ats": "ashby",
+      "board": "elevenlabs",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Synthesia",
+      "ats": "ashby",
+      "board": "synthesia",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Speechmatics",
+      "ats": "ashby",
+      "board": "speechmatics",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Smartling",
+      "ats": "greenhouse",
+      "board": "smartling",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Cohere",
+      "ats": "ashby",
+      "board": "cohere",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Parloa",
+      "ats": "ashby",
+      "board": "parloa",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "n8n",
+      "ats": "ashby",
+      "board": "n8n",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Celonis",
+      "ats": "greenhouse",
+      "board": "celonis",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "Langdock",
+      "ats": "ashby",
+      "board": "langdock",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    },
+    {
+      "name": "DeepJudge",
+      "ats": "ashby",
+      "board": "deepjudge",
+      "enabled": true,
+      "tracks": [
+        "track_a"
+      ]
+    }
+  ]
+}

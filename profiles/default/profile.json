@@ -1,0 +1,313 @@
+{
+  "profile_version": 1,
+  "ba": {
+    "page_size": 50,
+    "pages_per_query": 2,
+    "published_within_days": 30,
+    "request_delay_seconds": 0.4,
+    "max_detail_fetches": 200,
+    "include_temp_agencies": true,
+    "include_private_recruiters": true
+  },
+  "track_a": {
+    "label": "Track A – Jobs",
+    "angebotsart": 1,
+    "queries": [
+      "Localization",
+      "Lokalisierung",
+      "Localization Engineer",
+      "Übersetzungsmanagement",
+      "Sprachtechnologie",
+      "Computerlinguistik",
+      "NLP",
+      "Natural Language Processing",
+      "Speech Recognition",
+      "Machine Learning Engineer",
+      "AI Engineer",
+      "KI Engineer",
+      "Data Analyst",
+      "Datenanalyst",
+      "Data Engineer",
+      "Python Developer",
+      "Python Entwickler",
+      "Automation Engineer",
+      "Prozessautomatisierung",
+      "Prompt Engineer",
+      "Arabisch",
+      "Arabic"
+    ],
+    "title_rules": [
+      {
+        "label": "Core localization / language-tech title",
+        "weight": 30,
+        "patterns": [
+          "locali[sz]ation",
+          "lokalisierung",
+          "language data",
+          "sprachdaten",
+          "computerlinguist",
+          "\\bnlp\\b",
+          "natural language",
+          "\\bspeech\\b",
+          "spracherkennung",
+          "\\basr\\b",
+          "linguist",
+          "sprachtechnolog",
+          "translation (technology|engineer|management|operations)",
+          "übersetzungsmanagement"
+        ]
+      },
+      {
+        "label": "AI / data / automation title",
+        "weight": 15,
+        "patterns": [
+          "machine learning",
+          "\\bml\\b",
+          "\\bai\\b",
+          "\\bki\\b",
+          "artificial intelligence",
+          "künstliche intelligenz",
+          "data analyst",
+          "datenanalyst",
+          "data engineer",
+          "data scien",
+          "python",
+          "automati[sz]",
+          "automatisierung",
+          "workflow",
+          "prompt",
+          "\\bllm\\b",
+          "generative ai",
+          "\\bgenai\\b"
+        ]
+      },
+      {
+        "label": "Arabic in title",
+        "weight": 10,
+        "patterns": [
+          "arab"
+        ]
+      }
+    ],
+    "title_score_cap": 45,
+    "description_bonus": {
+      "weight": 5,
+      "cap": 30,
+      "patterns": [
+        "arab",
+        "\\bllm",
+        "gemini",
+        "openai|\\bgpt",
+        "\\bocr\\b",
+        "machine translation|maschinelle übersetzung",
+        "\\btms\\b|translation management",
+        "quality assurance|qualitätssicherung",
+        "pipeline",
+        "\\bnlp\\b",
+        "whisper|\\basr\\b|speech",
+        "python",
+        "subtit|untertitel",
+        "dubbing|synchronisation"
+      ]
+    },
+    "flags": [
+      {
+        "label": "Visa / relocation support mentioned",
+        "weight": 10,
+        "pattern": "visa sponsor|visa support|visum|relocation|umzugs|blue card|blaue karte"
+      }
+    ],
+    "english_posting_weight": 5,
+    "penalties": [
+      {
+        "label": "German C1/C2 required",
+        "weight": -20,
+        "pattern": "(deutsch|german)[^.\\n]{0,40}\\b(c1|c2)\\b|\\b(c1|c2)\\b[^.\\n]{0,25}(deutsch|german)"
+      },
+      {
+        "label": "Fluent / business-fluent German",
+        "weight": -15,
+        "pattern": "verhandlungssicher[^.\\n]{0,30}deutsch|deutsch[^.\\n]{0,30}verhandlungssicher|business[- ]fluent german|fluent (in )?german|fließend[^.\\n]{0,15}deutsch|fliessend[^.\\n]{0,15}deutsch|deutsch[^.\\n]{0,15}fließend"
+      },
+      {
+        "label": "Native German required",
+        "weight": -40,
+        "pattern": "muttersprach[^.\\n]{0,30}deutsch|deutsch[^.\\n]{0,20}muttersprach|native german|german native|deutsche muttersprache"
+      },
+      {
+        "label": "8+ years experience asked",
+        "weight": -15,
+        "pattern": "\\b(8|9|10|12|15)\\+?\\s*(jahre|years)"
+      }
+    ],
+    "title_excludes": [
+      "werkstudent",
+      "working student",
+      "praktik",
+      "\\bintern\\b",
+      "internship",
+      "minijob",
+      "aushilfe",
+      "ehrenamt",
+      "volunteer",
+      "abschlussarbeit",
+      "thesis",
+      "nebenjob",
+      "ausbildung zu[mr]",
+      "duales studium"
+    ],
+    "salary": {
+      "mode": "annual",
+      "thresholds": [
+        {
+          "min": 50700,
+          "label": "≥ €50,700 (Blue Card)",
+          "weight": 10
+        },
+        {
+          "min": 45934,
+          "label": "≥ €45,934 (Blue Card shortage)",
+          "weight": 8
+        },
+        {
+          "min": 45630,
+          "label": "≥ €45,630 (§19c IT)",
+          "weight": 6
+        }
+      ],
+      "below_label": "< €45,630 (§18b only)",
+      "below_weight": 0
+    },
+    "min_title_score_for_details": 10
+  },
+  "track_b": {
+    "label": "Track B – Ausbildung",
+    "angebotsart": 4,
+    "queries": [
+      "Fachinformatiker Daten- und Prozessanalyse",
+      "Fachinformatiker Anwendungsentwicklung",
+      "Kaufmann für Digitalisierungsmanagement",
+      "Kauffrau für Digitalisierungsmanagement",
+      "Mathematisch-technischer Softwareentwickler"
+    ],
+    "title_rules": [
+      {
+        "label": "Daten- und Prozessanalyse",
+        "weight": 30,
+        "patterns": [
+          "daten- und prozessanalyse",
+          "datenanalyse",
+          "prozessanalyse"
+        ]
+      },
+      {
+        "label": "Other target profession",
+        "weight": 20,
+        "patterns": [
+          "anwendungsentwicklung",
+          "digitalisierungsmanagement",
+          "mathematisch-technische"
+        ]
+      },
+      {
+        "label": "Fachinformatiker (any)",
+        "weight": 5,
+        "patterns": [
+          "fachinformatiker"
+        ]
+      }
+    ],
+    "title_score_cap": 40,
+    "description_bonus": {
+      "weight": 5,
+      "cap": 20,
+      "patterns": [
+        "tarif",
+        "python",
+        "\\bsql\\b",
+        "künstliche intelligenz|\\bki\\b|\\bai\\b",
+        "verkürz",
+        "international",
+        "englisch|english"
+      ]
+    },
+    "flags": [],
+    "english_posting_weight": 0,
+    "penalties": [],
+    "title_excludes": [
+      "umschulung",
+      "schulische ausbildung"
+    ],
+    "salary": {
+      "mode": "monthly",
+      "thresholds": [
+        {
+          "min": 1048,
+          "label": "pay ≥ €1,048/month (visa OK)",
+          "weight": 10
+        }
+      ],
+      "below_label": "pay < €1,048/month (visa needs extra funds)",
+      "below_weight": -25
+    },
+    "min_title_score_for_details": 5,
+    "portals": [
+      {
+        "name": "Ausbildung.de",
+        "domain": "ausbildung.de"
+      },
+      {
+        "name": "AZUBIYO",
+        "domain": "azubiyo.de"
+      },
+      {
+        "name": "Azubi.de",
+        "domain": "azubi.de"
+      },
+      {
+        "name": "AUBI-plus",
+        "domain": "aubi-plus.de"
+      },
+      {
+        "name": "IHK-Lehrstellenbörse",
+        "domain": "ihk-lehrstellenboerse.de"
+      },
+      {
+        "name": "IHK Ausbildungsatlas",
+        "domain": "derausbildungsatlas.de"
+      },
+      {
+        "name": "Lehrstellen-Radar (Handwerk)",
+        "domain": "lehrstellen-radar.de"
+      },
+      {
+        "name": "ausbildungsstellen.de",
+        "domain": "ausbildungsstellen.de"
+      },
+      {
+        "name": "Ausbildungsheld",
+        "domain": "ausbildungsheld.de"
+      },
+      {
+        "name": "ausbildung123",
+        "domain": "ausbildung123.de"
+      },
+      {
+        "name": "Jumpforward",
+        "domain": "jumpforward.de"
+      },
+      {
+        "name": "meinestadt.de",
+        "domain": "meinestadt.de"
+      },
+      {
+        "name": "StepStone",
+        "domain": "stepstone.de"
+      },
+      {
+        "name": "Indeed",
+        "domain": "de.indeed.com"
+      }
+    ]
+  }
+}
